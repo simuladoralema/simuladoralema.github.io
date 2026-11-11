@@ -2,7 +2,7 @@
 // Persistência (localStorage)
 // ---------------------------------------------------------------------------
 
-function saveStorage() {
+export function saveStorage() {
 	localStorage.clear();
 	var frms = ['myform', 'myform2'];
 	$.each(frms, function (i, v) {
@@ -19,7 +19,7 @@ function saveStorage() {
 	});
 }
 
-function loadStorage() {
+export function loadStorage() {
 	$.each(localStorage, function (key, val) {
 		var ptype = $('#' + key).prop('type');
 		if ((ptype && ptype == 'radio') || ptype == 'checkbox') {

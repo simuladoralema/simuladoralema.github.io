@@ -1,3 +1,6 @@
+import { saveStorage, loadStorage } from './main.js'; 
+//import saveStorage from "main"; 
+
 let liq1 = 0;
 let liq2 = 0;
 
