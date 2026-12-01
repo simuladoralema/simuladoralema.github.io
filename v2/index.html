@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Simulador de Salário — ALEMA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Simulador de salário dos servidores da Assembleia Legislativa do Maranhão.">
+  <meta name="theme-color" content="#12355b">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="brasao.png">
+  <link rel="apple-touch-icon" href="icone-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-sim="1">
+  <header class="topo">
+    <img src="brasao.png" alt="" width="28" height="28">
+    <h1>Simulador de Salário <span>ALEMA</span></h1>
+  </header>
+
+  <div class="faixa" role="status" aria-live="polite">
+    <div><small>Líquido 1</small><b id="liq1">R$ 0,00</b></div>
+    <div><small>Líquido 2</small><b id="liq2">R$ 0,00</b></div>
+    <div><small>Diferença</small><b id="dif">R$ 0,00</b><i id="difPct"></i></div>
+  </div>
+
+  <nav class="abas" aria-label="Simulação exibida">
+    <button type="button" data-sim="1" aria-pressed="true">Simulação 1</button>
+    <button type="button" data-sim="2" aria-pressed="false">Simulação 2</button>
+  </nav>
+
+  <div id="ferramentas" class="ferramentas">
+    <button type="button" class="leve" data-acao="baixo">Copiar 1 para 2</button>
+    <button type="button" class="leve" data-acao="cima">Copiar 2 para 1</button>
+    <button type="button" class="leve" data-acao="inverter">Inverter</button>
+  </div>
+
+  <main id="sims"></main>
+
+  <footer>
+    <p><b>Atenção:</b> os valores calculados não podem ser considerados 100% corretos, devido a possíveis erros de cálculo e mudanças nas fórmulas, alíquotas e gratificações. Não há responsabilidade por diferenças entre a simulação e os valores reais.</p>
+    <p>Projeto originalmente criado para os TAEs do executivo federal (<a href="https://taes.com.br">taes.com.br</a>), por <a href="http://www.alanmol.com.br">Alan Mól</a> (2013–2023). Adaptado para a Assembleia Legislativa do Maranhão por <a href="https://github.com/2641624">Daniel Torres</a> (2024).</p>
+  </footer>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
